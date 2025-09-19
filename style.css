@@ -1,0 +1,12 @@
+body{
+    min-width: 375px;
+}
+
+input.error {
+  border: 2px solid #ef4444;
+  background-color: #fee2e2;
+}
+input.ok {
+  border: 2px solid #22c55e;
+  background-color: #dcfce7;
+}
